@@ -4,6 +4,10 @@ Full-Stack Developer building products people actually use.
 
 ### What I'm building
 
+**[Workspace](https://github.com/celikerstudio/workspace-by-celiker)** — Your Claude Code terminals, tasks and workflows in one place. A free Mac app, open source.
+
+**[Carve](https://apps.apple.com/nl/app/carve-fitness-game/id6742664476)** — iOS app that turns your training into a game. Your camera counts the reps. *(private)*
+
 **[Carve Wiki](https://carve-wiki-info-celikernls-projects.vercel.app)** — Evidence-based fitness encyclopedia with 97+ articles on nutrition, exercise science & training. Built with Next.js, Supabase & AI-powered content.
 
 **Transport Academie** — SaaS platform for a Dutch driving school company. Student management, payments, scheduling, and compliance — all in one system. *(private)*
